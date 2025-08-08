@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="app_title">Smart Farmer Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 data-i18n="app_title">🌾 Smart Farmer Assistant</h1>
+
+    <div class="section">
+      <p id="location">📍 Detecting location...</p>
+      <p id="weather">🌡️ Loading weather...</p>
+    </div>
+
+    <div class="section">
+      <h2 data-i18n="choose_crop">Choose Crop</h2>
+      <select id="cropSelect"></select>
+      <button id="btnGetTips" data-i18n="get_tips">Get Tips</button>
+      <div id="cropTips"></div>
+    </div>
+
+    <div class="section">
+      <h2 data-i18n="gov_scheme">Government Schemes</h2>
+      <a href="https://www.myscheme.gov.in/" target="_blank" data-i18n="view_schemes">🔗 View Official Schemes</a>
+    </div>
+
+    <div class="section">
+      <h2 data-i18n="language">🌐 Language</h2>
+      <button onclick="setLanguage('en')">English</button>
+      <button onclick="setLanguage('hi')">हिंदी</button>
+      <button onclick="setLanguage('kn')">ಕನ್ನಡ</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
