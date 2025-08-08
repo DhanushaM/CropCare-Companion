@@ -1,4 +1,3 @@
-// Replace with your actual OpenWeatherMap API key here:
 const OPENWEATHER_API_KEY = "cc649fff1df49f2e7d99cbcefb0d3872";
 
 let translations = {
@@ -13,7 +12,7 @@ let translations = {
     "fertilizer": "Fertilizer",
     "pesticide": "Pesticide",
     "location_detecting": "📍 Detecting location...",
-    "weather_loading": "🌡️ Loading weather...",
+    "weather_loading": "🌡 Loading weather...",
     "location_permission_denied": "Location permission denied.",
     "location_unavailable": "Location unavailable.",
     "location_timeout": "Location request timed out.",
@@ -267,8 +266,8 @@ function showLocationAndWeather() {
         const temp = data.main.temp;
         const desc = data.weather[0].description;
 
-        let locationText = city ? `${(currentLang === 'hi' ? "स्थान" : currentLang === 'kn' ? "ಸ್ಥಳ" : "📍 Location")}: ${city}` : "";
-        let weatherText = `${currentLang === 'hi' ? "मौसम" : currentLang === 'kn' ? "ಹವಾಮಾನ" : "🌡️ Weather"}: ${desc}, ${temp}°C`;
+        let locationText = city ? `${currentLang === 'hi' ? "स्थान" : currentLang === 'kn' ? "ಸ್ಥಳ" : "📍 Location"}: ${city}` : "";
+        let weatherText = `${currentLang === 'hi' ? "मौसम" : currentLang === 'kn' ? "ಹವಾಮಾನ" : "🌡 Weather"}: ${desc}, ${temp}°C`;
 
         locationEl.textContent = locationText || locationEl.textContent;
         weatherEl.textContent = weatherText;
